@@ -3,7 +3,7 @@
 
 package:
   name: r-httr2
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 031990311482479da4bb910369606c73bb2b2456b8b8c1ab877ad8fbb0703c75
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
